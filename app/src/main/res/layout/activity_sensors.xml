@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sensor_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0E0E0">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tilt your phone to move the ball"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="20dp" />
+
+    <View
+        android:id="@+id/ball"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@android:drawable/presence_online"
+        android:layout_gravity="center" />
+
+</FrameLayout>
